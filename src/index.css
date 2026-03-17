@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-warm: #ce690c;
+  --color-rust: #9d3c23;
+  --color-gold: #eaa800;
+  --color-olive: #9d9e1f;
+  --color-teal: #34a196;
+  --color-navy: #102037;
+  --color-earth: #3e2c1b;
+  --color-deep-brown: #251313;
+  --color-cream: #eae0cb;
+
+  --font-heading: "Cinzel Decorative", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-amber-warm);
+  color: var(--color-cream);
+}
+
+/* Hide scrollbar for horizontal scroll containers */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Safe area for notch devices */
+@supports (padding: env(safe-area-inset-top)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
